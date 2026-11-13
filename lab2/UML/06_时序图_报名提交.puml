@@ -1,0 +1,72 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 时序图  报名提交与重复请求处理
+hide footbox
+actor "参与者" as User
+boundary "活动详情页" as Page
+control "报名服务" as Service
+database "数据库" as DB
+User -> Page : 选择场次、类别并提交
+Page -> Service : apply(poolId, requestKey, version)
+Service -> Service : 验证身份；按接收序号调度
+group 数据库事务
+ Service -> DB : BEGIN；锁定本用户在该活动的操作范围
+ Service -> DB : 查询幂等键及已有报名
+ alt 同一次请求已处理
+  DB --> Service : 原结果及当前记录状态
+ else 首次处理
+  Service -> DB : 锁定活动与名额池；读取当前条件
+  Service -> Service : 检查截止、暂停、禁报和类别规则
+  alt 条件不满足
+   Service -> DB : 保存失败结果与失败日志
+  else 条件满足
+   Service -> DB : 创建申请报名；记录请求唯一键
+   Service -> DB : 在 occupied + held < capacity 时占额
+   alt 占额成功
+    Service -> DB : 报名成功；生成唯一凭证；保存日志
+   else 已满
+    Service -> DB : 保持申请报名；保存需本人选择的结果
+   end
+  end
+ end
+ Service -> DB : COMMIT
+end
+Service --> Page : 成功 / 失败 / 询问是否候补
+Page --> User : 展示结果；刷新当前状态
+opt 用户明确选择候补
+ User -> Page : 同意候补
+ Page -> Service : joinWaitlist(registrationId, newRequestKey)
+ Service -> DB : 事务内重新校验当前条件与申请状态
+ alt 仍可候补
+  Service -> DB : 申请报名→候补中；记录排队序号和日志
+ else 已截止或状态冲突
+  Service -> DB : 返回当前结果；不重复加入队列
+ end
+ Service --> Page : 当前报名状态
+end
+note over Service,DB
+ 同一名额池按服务端接收序号串行调度
+ 幂等检查、占额和状态更新在事务内完成
+ 同一用户跨类别操作也需串行校验场次限制
+end note
+
+@enduml

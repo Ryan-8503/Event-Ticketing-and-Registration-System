@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<rect x="16" y="102" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">审核工作台</text>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">操作日志</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">违规与申诉</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">审核工作台</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="97" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">一级管理员</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<rect x="246" y="112" width="278" height="601" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="146" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">待处理申请</text>
+<rect x="262" y="173" width="245" height="139" rx="8" fill="#E8F1FA" stroke="none"/>
+<text x="278" y="205" font-family="Noto Sans CJK SC" font-size="19" font-weight="600" fill="#245D94">秋季社团分享会</text>
+<text x="278" y="239" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">申请类型：取消活动</text>
+<rect x="278" y="261" width="97" height="29" rx="6" fill="#FFF3DF" stroke="none"/>
+<text x="289" y="282" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#9B6419">待一级复审</text>
+<text x="278" y="362" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#20364D">摄影作品交流会</text>
+<text x="278" y="396" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#66788A">申请类型：发布</text>
+<rect x="278" y="417" width="97" height="29" rx="6" fill="#EDF1F5" stroke="none"/>
+<text x="289" y="438" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#66788A">待二级初审</text>
+<rect x="544" y="112" width="628" height="601" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="566" y="146" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">取消申请详情</text>
+<rect x="567" y="169" width="142" height="29" rx="6" fill="#FFF3DF" stroke="none"/>
+<text x="578" y="190" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#9B6419">报名和验票已暂停</text>
+<text x="567" y="242" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">申请原因</text>
+<text x="567" y="273" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">场地安排变更，原场次无法正常举行。</text>
+<path d="M567,303 L1148,303" stroke="#DFE6EC" stroke-width="1"/>
+<text x="567" y="343" font-family="Noto Sans CJK SC" font-size="20" font-weight="600" fill="#20364D">审核进度</text>
+<text x="567" y="385" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#20364D">1  二级管理员初审</text>
+<rect x="936" y="365" width="67" height="29" rx="6" fill="#E6F4EE" stroke="none"/>
+<text x="947" y="386" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#22735A">已通过</text>
+<text x="567" y="429" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#20364D">2  一级管理员复审</text>
+<rect x="936" y="408" width="67" height="29" rx="6" fill="#FFF3DF" stroke="none"/>
+<text x="947" y="429" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#9B6419">待处理</text>
+<text x="567" y="484" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">处理意见（驳回时必填）</text>
+<rect x="567" y="496" width="580" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="580" y="525" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">请填写审核意见</text>
+<text x="567" y="579" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">通过后相关资格与电子凭证失效，并通知已报名参与者。</text>
+<rect x="567" y="627" width="163" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="583" y="654" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">审核通过</text>
+<rect x="750" y="627" width="163" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="766" y="654" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">驳回申请</text>
+</svg>

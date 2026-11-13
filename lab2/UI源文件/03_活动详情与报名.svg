@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<rect x="16" y="102" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">发现活动</text>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">我的报名</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">消息通知</text>
+<text x="31" y="307" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">我的申诉</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">活动详情与报名</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="67" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">参与者</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<rect x="246" y="112" width="505" height="600" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="269" y="155" font-family="Noto Sans CJK SC" font-size="30" font-weight="600" fill="#20364D">秋季社团分享会</text>
+<rect x="268" y="171" width="82" height="29" rx="6" fill="#E6F4EE" stroke="none"/>
+<text x="279" y="192" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#22735A">免费活动</text>
+<text x="269" y="242" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动时间</text>
+<text x="269" y="272" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">2026/11/20 14:00 - 16:00</text>
+<text x="269" y="304" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动地点</text>
+<text x="269" y="334" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">仙林校区 · 学生活动中心</text>
+<text x="269" y="366" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">报名截止</text>
+<text x="269" y="396" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">2026/11/19 18:00</text>
+<text x="269" y="428" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">允许取消至</text>
+<text x="269" y="458" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">2026/11/20 12:00</text>
+<path d="M269,485 L728,485" stroke="#DFE6EC" stroke-width="1"/>
+<text x="269" y="522" font-family="Noto Sans CJK SC" font-size="20" font-weight="600" fill="#20364D">活动内容</text>
+<text x="269" y="558" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#20364D">听各社团介绍本学期活动，与成员交流参与经验。报</text>
+<text x="269" y="588" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#20364D">名后请按所选场次和类别入场。</text>
+<rect x="772" y="112" width="400" height="600" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="794" y="146" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">报名资料</text>
+<text x="793" y="184" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">场次 / 报名类别</text>
+<rect x="793" y="196" width="357" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="806" y="225" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">下午场 / 普通报名</text>
+<text x="793" y="275" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">姓名 / 学号</text>
+<rect x="793" y="287" width="357" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="806" y="316" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">张同学 / 20260001</text>
+<text x="793" y="366" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">学院</text>
+<rect x="793" y="378" width="357" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="806" y="407" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">计算机学院</text>
+<rect x="793" y="443" width="357" height="148" rx="9" fill="#FFF6E7" stroke="none"/>
+<text x="809" y="478" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#8A5A1F">名额已满，是否加入候补？</text>
+<text x="809" y="511" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#8A5A1F">只有确认同意后才会加入队列；等待选择不</text>
+<text x="809" y="536" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#8A5A1F">占用名额。</text>
+<rect x="793" y="616" width="173" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="809" y="643" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">同意候补</text>
+<rect x="977" y="616" width="173" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="993" y="643" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">暂不候补</text>
+</svg>

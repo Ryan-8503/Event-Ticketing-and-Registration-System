@@ -1,0 +1,75 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 活动图  发布 修改和取消的两级审核
+|组织者|
+start
+:编辑草稿或选择已发布活动;
+:提交发布 / 修改 / 取消申请;
+|系统|
+:检查操作者权限和申请版本;
+if (修改已发布的类别或内容?) then (是)
+ :拒绝修改并提示锁定字段;
+ stop
+endif
+if (取消申请?) then (是)
+ :记录原状态;暂停报名和验票;
+else (否)
+ if (已发布活动的修改?) then (是)
+  :记录原状态;暂停报名;
+ endif
+endif
+:保存待二级审核申请;
+|二级管理员|
+:查看资料和变更内容;
+if (初审通过?) then (是)
+ |系统|
+ :保存初审决定;转待一级审核;
+else (否)
+ |系统|
+ :记录驳回理由;结束本次申请;
+ :恢复申请前状态并重算开放条件;
+ :保存日志并通知组织者;
+ stop
+endif
+|一级管理员|
+:复核初审结果和活动内容;
+if (复审通过?) then (是)
+ |系统|
+ if (取消申请?) then (是)
+  :活动变为已取消;
+  :报名、候补和凭证资格失效;
+  :通知受影响参与者;
+ else (否)
+  :发布通过审核的版本;
+  :按当前时间重算报名开放状态;
+ endif
+else (否)
+ |系统|
+ :记录驳回理由;恢复原状态;
+ :按当前时间重算开放条件;
+endif
+|系统|
+:保存审核决定和关键操作日志;
+:发送站内通知;
+stop
+
+@enduml

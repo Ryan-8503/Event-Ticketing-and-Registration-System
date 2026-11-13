@@ -1,0 +1,112 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 类图  报名与名额核心对象
+top to bottom direction
+class "用户\nUser" as User {
+ -id: long
+ -studentNo: string
+ -roles: Set<Role>
+ +can(action, resource): bool
+}
+class "活动\nEvent" as Event {
+ -id: long
+ -status: EventStatus
+ -publishedVersion: int
+ +allowsSignup(now): bool
+}
+class "场次\nSession" as Session {
+ -id: long
+ -startAt, endAt: datetime
+ -signupDeadline: datetime
+ -cancelDeadline: datetime
+}
+class "报名类别\nCategory" as Category {
+ -id: long
+ -name: string
+ -conflictRule: optional
+}
+class "票种\nTicketType" as Type {
+ -id: long
+ -name: string
+ -price: 0
+}
+class "名额池\nQuotaPool" as Pool {
+ -id: long
+ -capacity, occupied, held: int
+ +available(): int
+ +tryReserve(): bool
+}
+class "报名记录\nRegistration" as R {
+ -id: long
+ -status: RegistrationStatus
+ -receivedSeq: long
+ -name, studentNo, college: string
+ +cancel(now): Result
+}
+class "候补确认机会\nWaitlistOffer" as Offer {
+ -id: long
+ -deadline: datetime
+ -status: OfferStatus
+ +confirm(now): Result
+}
+class "电子凭证\nCredential" as C {
+ -registrationId: long
+ -token: string
+ +isValid(now): bool
+}
+class "签到记录\nCheckin" as Checkin {
+ -registrationId: long
+ -checked: bool
+ -checkedAt: datetime?
+ +correct(reason): Result
+}
+class "报名服务\nRegistrationService" as Service <<service>> {
+ +apply(user, pool, requestKey)
+ +joinWaitlist(registrationId)
+ +confirmOffer(offerId)
+ +cancel(registrationId)
+}
+Event "1" *-- "1..*" Session
+Event "1" *-- "1..*" Category
+Event "1" *-- "0..*" Type
+Session "1" -- "1..*" Pool
+Category "1" -- "0..*" Pool
+User "1" -- "0..*" R : 提交
+Pool "1" -- "0..*" R
+R "1" *-- "0..*" Offer
+R "1" -- "0..1" C
+R "1" -- "0..1" Checkin
+Service ..> R : 更新状态
+Service ..> Pool : 事务内更新
+Service ..> Offer : 按序递补
+note bottom of Pool
+ UNIQUE(sessionId, categoryId)
+ occupied + held <= capacity
+ 候补中不占额，确认中占 held
+end note
+note bottom of Type
+ 当前仅保存免费票种信息
+ 与场次、类别的业务映射待确认
+ 不另设可扣减的名额池
+end note
+
+@enduml

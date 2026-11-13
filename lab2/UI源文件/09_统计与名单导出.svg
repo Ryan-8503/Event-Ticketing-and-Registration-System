@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">活动管理</text>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">名额与候补</text>
+<rect x="16" y="220" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">统计与名单</text>
+<text x="31" y="307" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">审核进度</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">统计与名单</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="67" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">组织者</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<text x="246" y="135" font-family="Noto Sans CJK SC" font-size="25" font-weight="600" fill="#20364D">校园摄影分享会 · 11月10日场</text>
+<rect x="1006" y="113" width="67" height="29" rx="6" fill="#EDF1F5" stroke="none"/>
+<text x="1017" y="134" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#66788A">已结束</text>
+<rect x="246" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="264" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">有效报名</text>
+<text x="264" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">80</text>
+<rect x="481" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="499" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">实际到场</text>
+<text x="499" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">66</text>
+<rect x="716" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="734" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">缺席人数</text>
+<text x="734" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">14</text>
+<rect x="951" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="969" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">场次容量</text>
+<text x="969" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">100</text>
+<rect x="246" y="286" width="926" height="427" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="320" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">报名成功者名单</text>
+<rect x="934" y="307" width="214" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="950" y="334" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">导出 CSV 名单</text>
+<text x="268" y="370" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">当前统计：普通报名 60 人（到场 50）；志愿者 20 人（到场 16）。</text>
+<rect x="268" y="398" width="881" height="46" rx="5" fill="#EDF3F8" stroke="none"/>
+<text x="282" y="427" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">姓名</text>
+<text x="402" y="427" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">学号</text>
+<text x="587" y="427" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">学院</text>
+<text x="817" y="427" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">报名类别</text>
+<text x="997" y="427" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">到场情况</text>
+<rect x="268" y="444" width="881" height="46" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="473" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">张同学</text>
+<text x="402" y="473" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">20260001</text>
+<text x="587" y="473" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">计算机学院</text>
+<text x="817" y="473" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">普通报名</text>
+<text x="997" y="473" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">已到场</text>
+<path d="M268,490 L1149,490" stroke="#DFE6EC" stroke-width="1"/>
+<text x="282" y="519" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">王同学</text>
+<text x="402" y="519" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">20260002</text>
+<text x="587" y="519" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">电子学院</text>
+<text x="817" y="519" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">普通报名</text>
+<text x="997" y="519" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">缺席</text>
+<path d="M268,536 L1149,536" stroke="#DFE6EC" stroke-width="1"/>
+<rect x="268" y="536" width="881" height="46" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="565" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">李同学</text>
+<text x="402" y="565" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">20260003</text>
+<text x="587" y="565" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">文学院</text>
+<text x="817" y="565" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">志愿者</text>
+<text x="997" y="565" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">已到场</text>
+<path d="M268,582 L1149,582" stroke="#DFE6EC" stroke-width="1"/>
+<text x="282" y="611" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">陈同学</text>
+<text x="402" y="611" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">20260004</text>
+<text x="587" y="611" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">物理学院</text>
+<text x="817" y="611" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">普通报名</text>
+<text x="997" y="611" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">已到场</text>
+<path d="M268,628 L1149,628" stroke="#DFE6EC" stroke-width="1"/>
+<text x="268" y="674" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">共 80 条 · 候补和已取消记录不在导出名单中 · 导出按同一时刻的数据生成</text>
+</svg>

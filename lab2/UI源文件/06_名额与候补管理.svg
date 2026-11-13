@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">活动管理</text>
+<rect x="16" y="161" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">名额与候补</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">统计与名单</text>
+<text x="31" y="307" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">审核进度</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">名额与候补</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="67" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">组织者</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<text x="246" y="135" font-family="Noto Sans CJK SC" font-size="24" font-weight="600" fill="#20364D">秋季社团分享会 · 下午场 · 普通报名</text>
+<rect x="246" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="264" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">总名额</text>
+<text x="264" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">100</text>
+<rect x="481" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="499" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">报名成功</text>
+<text x="499" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">95</text>
+<rect x="716" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="734" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">确认中保留</text>
+<text x="734" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">5</text>
+<rect x="951" y="158" width="221" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="969" y="189" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">剩余可分配</text>
+<text x="969" y="239" font-family="Noto Sans CJK SC" font-size="33" font-weight="600" fill="#245D94">0</text>
+<rect x="246" y="286" width="926" height="427" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="320" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">候补队列</text>
+<text x="268" y="357" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">按进入候补的先后顺序排列，确认中名额不能分配给其他参与者。</text>
+<rect x="268" y="379" width="881" height="45" rx="5" fill="#EDF3F8" stroke="none"/>
+<text x="282" y="408" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">顺序</text>
+<text x="362" y="408" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">参与者</text>
+<text x="487" y="408" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">进入候补时间</text>
+<text x="732" y="408" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">状态</text>
+<text x="927" y="408" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">确认截止</text>
+<rect x="268" y="424" width="881" height="45" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="453" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">01</text>
+<text x="362" y="453" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">王同学</text>
+<text x="487" y="453" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/18 15:20:01</text>
+<text x="732" y="453" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">候补确认中</text>
+<text x="927" y="453" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/19 20:00</text>
+<path d="M268,469 L1149,469" stroke="#DFE6EC" stroke-width="1"/>
+<text x="282" y="498" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">02</text>
+<text x="362" y="498" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">李同学</text>
+<text x="487" y="498" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/18 15:20:03</text>
+<text x="732" y="498" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">候补确认中</text>
+<text x="927" y="498" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/19 20:00</text>
+<path d="M268,514 L1149,514" stroke="#DFE6EC" stroke-width="1"/>
+<rect x="268" y="514" width="881" height="45" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="543" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">03</text>
+<text x="362" y="543" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">陈同学</text>
+<text x="487" y="543" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/18 15:21:10</text>
+<text x="732" y="543" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">候补中</text>
+<text x="927" y="543" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">—</text>
+<path d="M268,559 L1149,559" stroke="#DFE6EC" stroke-width="1"/>
+<text x="282" y="588" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">04</text>
+<text x="362" y="588" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">刘同学</text>
+<text x="487" y="588" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">11/18 15:22:04</text>
+<text x="732" y="588" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">候补中</text>
+<text x="927" y="588" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">—</text>
+<path d="M268,604 L1149,604" stroke="#DFE6EC" stroke-width="1"/>
+<rect x="268" y="632" width="166" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="284" y="659" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">查看确认记录</text>
+<rect x="455" y="632" width="171" height="40" rx="7" fill="#EDF1F5" stroke="#DFE6EC"/>
+<text x="471" y="659" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#66788A">处理逾期批次</text>
+<text x="649" y="657" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">逾期释放与下一批规则待确认</text>
+</svg>

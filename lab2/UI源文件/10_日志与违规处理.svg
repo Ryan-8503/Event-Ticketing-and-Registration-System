@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">审核工作台</text>
+<rect x="16" y="161" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">操作日志</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">违规与申诉</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">操作日志与违规处理</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="97" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">一级管理员</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<rect x="246" y="112" width="926" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="267" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动</text>
+<rect x="267" y="157" width="352" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="280" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">秋季社团分享会</text>
+<text x="639" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">操作类型</text>
+<rect x="639" y="157" width="265" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="652" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">全部操作</text>
+<rect x="958" y="157" width="190" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="974" y="184" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">查询日志</text>
+<rect x="246" y="240" width="926" height="278" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="274" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">关键操作记录</text>
+<rect x="268" y="300" width="881" height="47" rx="5" fill="#EDF3F8" stroke="none"/>
+<text x="282" y="329" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">时间</text>
+<text x="437" y="329" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">操作者</text>
+<text x="587" y="329" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">业务对象</text>
+<text x="782" y="329" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">操作</text>
+<text x="1017" y="329" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">结果</text>
+<rect x="268" y="347" width="881" height="47" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="376" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">14:06:12</text>
+<text x="437" y="376" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">检票员01</text>
+<text x="587" y="376" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">REG-012</text>
+<text x="782" y="376" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">入场核验</text>
+<text x="1017" y="376" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">已验票</text>
+<path d="M268,394 L1149,394" stroke="#DFE6EC" stroke-width="1"/>
+<text x="282" y="423" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">14:08:35</text>
+<text x="437" y="423" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">检票员01</text>
+<text x="587" y="423" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">REG-012</text>
+<text x="782" y="423" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">重复核验</text>
+<text x="1017" y="423" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">拒绝重复</text>
+<path d="M268,441 L1149,441" stroke="#DFE6EC" stroke-width="1"/>
+<rect x="268" y="441" width="881" height="47" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="282" y="470" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">14:10:09</text>
+<text x="437" y="470" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">检票员02</text>
+<text x="587" y="470" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">REG-028</text>
+<text x="782" y="470" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">类别不匹配</text>
+<text x="1017" y="470" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">拒绝核验</text>
+<path d="M268,488 L1149,488" stroke="#DFE6EC" stroke-width="1"/>
+<rect x="246" y="538" width="926" height="175" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="572" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">异常核验记录的处理</text>
+<text x="268" y="611" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">核验失败只保存日志；走错场次、拿错凭证不直接认定为失信。</text>
+<rect x="268" y="645" width="244" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="284" y="672" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">查看事实与历史记录</text>
+<rect x="533" y="645" width="193" height="40" rx="7" fill="#EDF1F5" stroke="#DFE6EC"/>
+<text x="549" y="672" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#66788A">进入违规判定</text>
+<text x="750" y="673" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">具体违规条件确认后开放</text>
+</svg>

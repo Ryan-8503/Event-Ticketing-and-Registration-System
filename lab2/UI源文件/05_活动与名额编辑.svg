@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<rect x="16" y="102" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">活动管理</text>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">名额与候补</text>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">统计与名单</text>
+<text x="31" y="307" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">审核进度</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">编辑已发布活动</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="67" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">组织者</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<rect x="246" y="109" width="232" height="29" rx="6" fill="#FFF3DF" stroke="none"/>
+<text x="257" y="130" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#9B6419">已发布 · 修改后需重新审核</text>
+<rect x="1040" y="109" width="132" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="1056" y="136" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">新建活动</text>
+<rect x="246" y="160" width="926" height="552" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="267" y="195" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动名称</text>
+<rect x="267" y="207" width="430" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="280" y="236" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">秋季社团分享会</text>
+<text x="721" y="195" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动类别（发布后锁定）</text>
+<rect x="721" y="207" width="428" height="44" rx="6" fill="#EFF3F6" stroke="#DFE6EC"/>
+<text x="734" y="236" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#66788A">社团交流</text>
+<text x="267" y="285" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动内容描述（发布后锁定）</text>
+<rect x="267" y="297" width="882" height="44" rx="6" fill="#EFF3F6" stroke="#DFE6EC"/>
+<text x="280" y="326" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#66788A">社团介绍与参与经验交流</text>
+<text x="267" y="375" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">报名截止 / 取消截止</text>
+<rect x="267" y="387" width="430" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="280" y="416" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">11/19 18:00 / 11/20 12:00</text>
+<text x="721" y="375" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">候补确认截止（最迟 13:30）</text>
+<rect x="721" y="387" width="428" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="734" y="416" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">11/19 20:00</text>
+<rect x="267" y="457" width="882" height="45" rx="5" fill="#EDF3F8" stroke="none"/>
+<text x="281" y="486" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">场次</text>
+<text x="441" y="486" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">报名类别</text>
+<text x="621" y="486" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">票种信息</text>
+<text x="841" y="486" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">总名额</text>
+<text x="981" y="486" font-family="Noto Sans CJK SC" font-size="16" font-weight="600" fill="#20364D">占用 / 保留</text>
+<rect x="267" y="502" width="882" height="45" rx="0" fill="#FAFCFD" stroke="none"/>
+<text x="281" y="531" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">下午场</text>
+<text x="441" y="531" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">普通报名</text>
+<text x="621" y="531" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">免费入场</text>
+<text x="841" y="531" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">100</text>
+<text x="981" y="531" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">95 / 5</text>
+<path d="M267,547 L1149,547" stroke="#DFE6EC" stroke-width="1"/>
+<text x="281" y="576" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">下午场</text>
+<text x="441" y="576" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">志愿者</text>
+<text x="621" y="576" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">免费志愿者</text>
+<text x="841" y="576" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">20</text>
+<text x="981" y="576" font-family="Noto Sans CJK SC" font-size="16" font-weight="400" fill="#20364D">12 / 0</text>
+<path d="M267,592 L1149,592" stroke="#DFE6EC" stroke-width="1"/>
+<text x="267" y="622" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">名额按“场次 + 报名类别”计算；调整容量不能小于已占用与保留之和。</text>
+<rect x="267" y="647" width="130" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="283" y="674" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">保存草稿</text>
+<rect x="413" y="647" width="174" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="429" y="674" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">提交修改审核</text>
+<rect x="976" y="647" width="174" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="992" y="674" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">申请取消活动</text>
+</svg>
