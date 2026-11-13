@@ -21,15 +21,15 @@ hide empty members
 
 title 组件图  单体应用中的模块划分
 top to bottom direction
-component "Web界面\n参与者 / 组织者 / 检票 / 管理员" as Web
+component "Web界面\n按已授权角色显示功能" as Web
 package "应用服务层" {
- component "账号与权限\n登录、角色、资源范围" as Auth
- component "活动与审核\n场次、类别、版本、两级审核" as Event
- component "报名与候补\n名额池、顺序、确认、取消" as Reg
- component "凭证与签到\n核验、更正、缺席" as Ticket
- component "统计与导出\n容量、名单、到场情况" as Stats
- component "日志与申诉\n审计、处罚、申诉" as Audit
- component "站内通知\n候补机会、审核及取消通知" as Notify
+ component "账号与权限" as Auth
+ component "活动与审核" as Event
+ component "报名与候补" as Reg
+ component "凭证与签到" as Ticket
+ component "统计与导出" as Stats
+ component "日志与申诉" as Audit
+ component "站内通知" as Notify
 }
 component "数据访问层\n事务、唯一约束、查询" as Repo
 database "MySQL主库\n业务数据 + 操作日志" as DB

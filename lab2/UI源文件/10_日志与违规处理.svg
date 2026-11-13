@@ -16,13 +16,16 @@
 <text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
 <rect x="246" y="112" width="926" height="108" rx="10" fill="white" stroke="#DFE6EC"/>
 <text x="267" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动</text>
-<rect x="267" y="157" width="352" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<rect x="267" y="157" width="269" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
 <text x="280" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">秋季社团分享会</text>
-<text x="639" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">操作类型</text>
-<rect x="639" y="157" width="265" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
-<text x="652" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">全部操作</text>
-<rect x="958" y="157" width="190" height="40" rx="7" fill="#245D94" stroke="none"/>
-<text x="974" y="184" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">查询日志</text>
+<text x="551" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">操作类型</text>
+<rect x="551" y="157" width="173" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="564" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">全部操作</text>
+<text x="739" y="145" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">时间范围</text>
+<rect x="739" y="157" width="266" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="752" y="186" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">11/20 14:00 - 15:00</text>
+<rect x="1020" y="157" width="129" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="1036" y="184" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">查询</text>
 <rect x="246" y="240" width="926" height="278" rx="10" fill="white" stroke="#DFE6EC"/>
 <text x="268" y="274" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">关键操作记录</text>
 <rect x="268" y="300" width="881" height="47" rx="5" fill="#EDF3F8" stroke="none"/>

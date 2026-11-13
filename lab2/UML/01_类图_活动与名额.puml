@@ -1,0 +1,68 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 类图  活动 场次和名额池
+top to bottom direction
+class "活动 Event" as E {
+ -id: long
+ -status: EventStatus
+ -publishedVersion: int
+ +allowsSignup(now): bool
+}
+class "场次 Session" as S {
+ -id: long
+ -startAt, endAt: datetime
+ -signupDeadline: datetime
+ -cancelDeadline: datetime
+}
+class "类别 Category" as C {
+ -id: long
+ -name: string
+ -conflictRule: optional
+}
+class "票种 TicketType" as T {
+ -id: long
+ -name: string
+ -price: 0
+}
+class "名额池 QuotaPool" as P {
+ -id: long
+ -capacity: int
+ -occupied, held: int
+ +available(): int
+ +tryReserve(): bool
+}
+class "报名记录 Registration" as R {
+ -id: long
+ -poolId: long
+}
+E "1" *-- "1..*" S
+E "1" *-- "1..*" C
+E "1" *-- "0..*" T
+S "1" -- "1..*" P
+C "1" -- "0..*" P
+P "1" -- "0..*" R
+note bottom of P
+ 同一场次与类别只有一个名额池
+ occupied + held <= capacity
+end note
+
+@enduml

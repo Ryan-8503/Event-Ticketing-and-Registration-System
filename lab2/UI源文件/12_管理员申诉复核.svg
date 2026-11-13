@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1200" height="800" viewBox="0 0 1200 800">
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#F4F7FA" stroke="none"/>
+<rect x="0" y="0" width="218" height="800" rx="0" fill="#17324C" stroke="none"/>
+<text x="24" y="53" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="white">校园活动</text>
+<text x="24" y="80" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#BED1E0">报名与入场管理</text>
+<text x="31" y="130" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">审核工作台</text>
+<text x="31" y="189" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#CBD9E6">操作日志</text>
+<rect x="16" y="220" width="186" height="44" rx="8" fill="#2E5578" stroke="none"/>
+<text x="31" y="248" font-family="Noto Sans CJK SC" font-size="18" font-weight="500" fill="white">违规与申诉</text>
+<text x="24" y="751" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#A9C0D2">免费校园活动</text>
+<rect x="218" y="0" width="982" height="88" rx="0" fill="white" stroke="none"/>
+<text x="248" y="39" font-family="Noto Sans CJK SC" font-size="26" font-weight="600" fill="#20364D">申诉复核</text>
+<text x="248" y="66" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">活动票务与报名系统</text>
+<rect x="986" y="18" width="97" height="29" rx="6" fill="#E8F1FA" stroke="none"/>
+<text x="997" y="39" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#245D94">一级管理员</text>
+<text x="245" y="781" font-family="Noto Sans CJK SC" font-size="13" font-weight="400" fill="#66788A">界面设计示例 · 数据仅用于展示，不同页面对应不同流程时刻</text>
+<rect x="246" y="112" width="926" height="185" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="146" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">申诉编号 AP-20261113-001</text>
+<rect x="268" y="171" width="67" height="29" rx="6" fill="#FFF3DF" stroke="none"/>
+<text x="279" y="192" font-family="Noto Sans CJK SC" font-size="14" font-weight="400" fill="#9B6419">待复核</text>
+<text x="420" y="192" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#20364D">参与者：张同学 / 20260001</text>
+<text x="268" y="241" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#20364D">提交时间：11月13日 12:30    当前处罚：禁报一周（演示记录）</text>
+<rect x="246" y="319" width="926" height="394" rx="10" fill="white" stroke="#DFE6EC"/>
+<text x="268" y="353" font-family="Noto Sans CJK SC" font-size="21" font-weight="600" fill="#20364D">复核材料与处理结果</text>
+<text x="268" y="389" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">申诉内容</text>
+<text x="268" y="421" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#20364D">申请核对原核验记录及处罚依据。</text>
+<rect x="813" y="372" width="334" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="829" y="399" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">查看原处理记录</text>
+<text x="268" y="482" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">复核意见</text>
+<rect x="268" y="494" width="880" height="44" rx="6" fill="white" stroke="#DFE6EC"/>
+<text x="281" y="523" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#20364D">填写核对的事实与处理理由</text>
+<text x="268" y="579" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#66788A">撤销操作保留原处罚和申诉记录，并记录处理人、时间及原因。</text>
+<rect x="268" y="625" width="269" height="40" rx="7" fill="#245D94" stroke="none"/>
+<text x="284" y="652" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="white">同意申诉并撤销处罚</text>
+<rect x="559" y="625" width="175" height="40" rx="7" fill="white" stroke="#DFE6EC"/>
+<text x="575" y="652" font-family="Noto Sans CJK SC" font-size="16" font-weight="500" fill="#245D94">驳回申诉</text>
+</svg>
