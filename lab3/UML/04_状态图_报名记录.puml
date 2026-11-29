@@ -1,0 +1,56 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 状态图  报名记录的六种业务状态
+top to bottom direction
+state "申请报名" as Applying
+state "报名成功" as Registered
+state "候补中" as Waiting
+state "候补确认中" as Offered
+state "报名失败" as Failed
+state "取消报名" as Cancelled
+[*] --> Applying
+Applying --> Registered : 校验通过且有名额
+Applying --> Waiting : 满额且本人同意候补
+Applying --> Failed : 条件不符 / 拒绝候补 / 截止
+Waiting --> Offered : 按候补时间递补\n保留一个名额
+Waiting --> Cancelled : 本人取消
+Offered --> Registered : 截止前确认\n保留名额转为成功占额
+Offered --> Cancelled : 本人取消
+Registered --> Cancelled : 取消期限内且未签到
+Failed --> [*]
+Cancelled --> [*]
+note right of Applying
+ 满额后等待本人选择时仍为申请报名
+ 不占用名额，不自动加入候补
+end note
+note right of Offered
+ 超时后禁止确认
+ 后续状态及释放策略为待确认规则
+ 不擅自增加超时转移
+end note
+note bottom of Cancelled
+ 已验票/未验票为独立字段
+ 活动取消后资格统一失效
+ 历史报名状态映射另行确认
+end note
+
+@enduml

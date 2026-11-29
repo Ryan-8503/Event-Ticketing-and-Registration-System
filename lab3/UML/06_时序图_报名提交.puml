@@ -1,0 +1,56 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 时序图  报名提交与重复请求处理
+hide footbox
+actor "参与者" as User
+boundary "活动详情页" as Page
+control "报名服务" as Service
+database "数据库" as DB
+User -> Page : 选择场次、类别并提交
+Page -> Service : apply(poolId, requestKey, version)
+Service -> Service : 验证身份；按服务端接收顺序调度
+group 数据库事务
+ Service -> DB : BEGIN；锁定用户在活动中的操作范围
+ Service -> DB : 读取幂等结果及有效报名
+ alt 已处理的同次请求
+  DB --> Service : 返回原结果及当前状态
+ else 新请求
+  Service -> DB : 锁定名额池；读取当前规则和状态
+  Service -> Service : 校验截止、暂停、禁报及类别限制
+  alt 校验通过且有名额
+   Service -> DB : 占额；报名成功；生成凭证；保存日志
+  else 满额且其他条件有效
+   Service -> DB : 申请报名，不占额；保存待选择结果
+  else 校验不通过
+   Service -> DB : 保存失败结果和日志
+  end
+ end
+ Service -> DB : COMMIT
+end
+Service --> Page : 成功 / 失败 / 询问是否候补
+Page --> User : 展示结果并刷新状态
+note over Page,DB
+ 候补须本人明确同意后另发请求，再次校验当前条件。
+ 事务失败时回滚业务更新，另行记录失败日志。
+end note
+
+@enduml

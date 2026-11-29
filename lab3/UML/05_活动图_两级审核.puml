@@ -1,0 +1,53 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 活动图  两级审核与发布结果
+start
+:组织者提交发布 / 修改 / 取消申请;
+:系统校验权限、版本及锁定字段;
+if (校验通过?) then (是)
+ :系统保存申请及原状态
+修改暂停报名，取消暂停报名和验票;
+else (否)
+ :拒绝申请，返回原因;
+ stop
+endif
+:二级管理员初审;
+if (初审通过?) then (是)
+ :一级管理员复审;
+ if (复审通过?) then (是)
+  if (取消申请?) then (是)
+   :活动取消，报名 / 候补 / 凭证资格失效;
+  else (否)
+   :发布通过版本，重算开放条件;
+  endif
+ else (否)
+  :记录复审驳回，恢复原状态
+按当前时间重算开放条件;
+ endif
+else (否)
+ :记录初审驳回，恢复原状态
+按当前时间重算开放条件;
+endif
+:保存决定和日志，发送站内通知;
+stop
+
+@enduml

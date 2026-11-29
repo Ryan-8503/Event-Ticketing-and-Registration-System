@@ -1,0 +1,96 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 类图  审核 权限和操作记录
+top to bottom direction
+class "用户\nUser" as U {
+ -id: long
+ -roles: Set<Role>
+ +hasPermission(action): bool
+}
+class "活动\nEvent" as E {
+ -id: long
+ -organizerId: long
+ -currentVersion: int
+ +applyApprovedVersion()
+}
+class "活动版本\nEventVersion" as V {
+ -versionNo: int
+ -payload: json
+ -createdAt: datetime
+}
+class "审核申请\nReviewRequest" as R {
+ -kind: 发布/修改/取消
+ -stage: 二级/一级/完成
+ -previousEventStatus: string
+ +advance(): Result
+}
+class "审核决定\nReviewDecision" as D {
+ -level: 二级/一级
+ -result: 通过/驳回
+ -reason: string
+ -decidedAt: datetime
+}
+class "操作日志\nAuditLog" as L {
+ -actorId: long
+ -objectType, objectId: string
+ -action, result, reason: string
+ -happenedAt: datetime
+}
+class "处罚记录\nPenalty" as P {
+ -reason: string
+ -startAt, endAt: datetime?
+ -revoked: bool
+ +isActive(now): bool
+}
+class "申诉\nAppeal" as A {
+ -reason: string
+ -status: 待处理/通过/驳回
+ +resolve(decision): Result
+}
+class "审核服务\nReviewService" as S <<service>> {
+ +submit(eventId, kind, version)
+ +decide(requestId, actor, result)
+}
+U "1" -- "0..*" E : 发起
+E "1" *-- "1..*" V
+E "1" -- "0..*" R
+R "0..*" --> "0..1" V : 审核目标版本
+R "1" *-- "0..2" D
+U "1" -- "0..*" D : 审核者
+U "1" -- "0..*" L : 操作者
+U "1" -- "0..*" P : 被处罚人
+P "1" -- "0..1" A
+S ..> R
+S ..> E
+S ..> L
+note bottom of D
+ UNIQUE(requestId, level)
+ 二级通过后才接受一级决定
+ 驳回必须说明原因
+end note
+note bottom of P
+ 仅一级管理员可判定和撤销
+ 无效验票只记核验结果
+ 不自动生成处罚
+end note
+
+@enduml

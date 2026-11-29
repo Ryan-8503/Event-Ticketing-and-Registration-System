@@ -1,0 +1,70 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 组件图  单体应用中的模块划分
+top to bottom direction
+component "Web界面\n按已授权角色显示功能" as Web
+package "应用服务层" {
+ component "账号与权限" as Auth
+ component "活动与审核" as Event
+ component "报名与候补" as Reg
+ component "凭证与签到" as Ticket
+ component "统计与导出" as Stats
+ component "日志与申诉" as Audit
+ component "站内通知" as Notify
+}
+component "数据访问层\n事务、唯一约束、查询" as Repo
+database "MySQL主库\n业务数据 + 操作日志" as DB
+database "备用数据服务器" as Backup
+Web --> Auth : 验证身份
+Web --> Event
+Web --> Reg
+Web --> Ticket
+Web --> Stats
+Web --> Audit
+Reg ..> Event : 当前状态与规则
+Ticket ..> Reg : 报名资格
+Event --> Notify : 审核与取消结果
+Reg --> Notify : 候补确认机会
+Event --> Repo
+Reg --> Repo
+Ticket --> Repo
+Stats --> Repo : 只读统计
+Audit --> Repo
+Auth --> Repo
+Notify --> Repo : 保存通知及重试状态
+Repo --> DB
+DB --> Backup : 同步业务数据与日志
+Auth -[hidden]right- Event
+Event -[hidden]right- Reg
+Ticket -[hidden]right- Stats
+Stats -[hidden]right- Audit
+note bottom of Web
+ 隐藏按钮只改善使用体验
+ 每次接口请求仍在服务端检查权限
+end note
+note bottom of Repo
+ 关键状态与成功日志在同一事务提交
+ 被拒绝请求单独记录失败日志
+ 通知失败不回滚已成功的报名
+end note
+
+@enduml

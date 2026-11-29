@@ -1,0 +1,76 @@
+@startuml
+skinparam defaultFontName Noto Sans CJK SC
+skinparam defaultFontSize 15
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam ArrowColor #40546B
+skinparam classAttributeIconSize 0
+skinparam classBackgroundColor #F1F6FA
+skinparam classBorderColor #688195
+skinparam componentBackgroundColor #EDF4FA
+skinparam componentBorderColor #688195
+skinparam stateBackgroundColor #EDF4FA
+skinparam stateBorderColor #688195
+skinparam activityBackgroundColor #EDF4FA
+skinparam activityBorderColor #688195
+skinparam noteBackgroundColor #FFF9E8
+skinparam noteBorderColor #B9A572
+skinparam dpi 170
+hide empty members
+
+title 类图  报名 候补确认和核验
+top to bottom direction
+class "用户 User" as U {
+ -id: long
+ -roles: Set<Role>
+}
+class "名额池 QuotaPool" as P {
+ -id: long
+ +tryReserve(): bool
+}
+class "报名服务\nRegistrationService" as S <<service>> {
+ +apply(): Result
+ +joinWaitlist(): Result
+ +confirmOffer(): Result
+ +cancel(): Result
+}
+class "报名记录 Registration" as R {
+ -id, userId, poolId: long
+ -status: RegistrationStatus
+ -receivedSeq: long
+ -name, college: string
+ -studentNo: string
+ +cancel(now): Result
+}
+class "候补机会 WaitlistOffer" as O {
+ -id: long
+ -deadline: datetime
+ -status: OfferStatus
+ +confirm(now): Result
+}
+class "电子凭证 Credential" as C {
+ -registrationId: long
+ -token: string
+ +isValid(now): bool
+}
+class "签到记录 Checkin" as K {
+ -registrationId: long
+ -checked: bool
+ -checkedAt: datetime?
+ +correct(reason): Result
+}
+U "1" -- "0..*" R
+P "1" -- "0..*" R
+R "1" *-- "0..*" O
+R "1" -- "0..1" C
+R "1" -- "0..1" K
+S ..> R : 变更状态
+S ..> P : 占额 / 释放
+S ..> O : 按序递补
+note bottom of K
+ 验票标记与报名状态独立
+ 更正保留原操作日志
+end note
+
+@enduml
