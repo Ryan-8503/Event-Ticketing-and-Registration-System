@@ -1,0 +1,3 @@
+Reduced local input: login a
+Replay: password prompt receives EOF
+Reproduced: unhandled EOFError

@@ -1,0 +1,85 @@
+test_end_of_input_at_login_exits_without_traceback (tests.test_lab4_integration.ConsoleInputTest.test_end_of_input_at_login_exits_without_traceback) ... ERROR
+test_fifo_with_equal_queue_timestamps (tests.test_lab4_integration.Lab4Integration.test_fifo_with_equal_queue_timestamps) ... FAIL
+test_published_activity_to_roster (tests.test_lab4_integration.Lab4Integration.test_published_activity_to_roster)
+Accounts → Events → Registrations → Attendance → Insights. ... ok
+test_seat_freed_before_candidate_joins (tests.test_lab4_integration.Lab4Integration.test_seat_freed_before_candidate_joins) ... FAIL
+test_cancel_equal_start (tests.test_lab4_unit.SessionTimeTests.test_cancel_equal_start) ... ok
+test_cancel_one_second_after_start (tests.test_lab4_unit.SessionTimeTests.test_cancel_one_second_after_start) ... ok
+test_offer_at_start (tests.test_lab4_unit.SessionTimeTests.test_offer_at_start) ... ok
+test_offer_exactly_thirty_minutes_before_start (tests.test_lab4_unit.SessionTimeTests.test_offer_exactly_thirty_minutes_before_start) ... ok
+test_offer_one_second_too_late (tests.test_lab4_unit.SessionTimeTests.test_offer_one_second_too_late) ... ok
+test_offer_thirty_minutes_and_one_second_before_start (tests.test_lab4_unit.SessionTimeTests.test_offer_thirty_minutes_and_one_second_before_start) ... ok
+test_one_second_session (tests.test_lab4_unit.SessionTimeTests.test_one_second_session) ... ok
+test_reversed_session (tests.test_lab4_unit.SessionTimeTests.test_reversed_session) ... ok
+test_signup_equal_cancel (tests.test_lab4_unit.SessionTimeTests.test_signup_equal_cancel) ... ok
+test_signup_one_second_after_cancel (tests.test_lab4_unit.SessionTimeTests.test_signup_one_second_after_cancel) ... ok
+test_typical_schedule (tests.test_lab4_unit.SessionTimeTests.test_typical_schedule) ... ok
+test_zero_length_session (tests.test_lab4_unit.SessionTimeTests.test_zero_length_session) ... ok
+test_appeal_reversal_allows_new_signup (tests.test_workflows.Workflows.test_appeal_reversal_allows_new_signup) ... ok
+test_cancellation_pauses_checkin_then_revokes_credential_and_queue (tests.test_workflows.Workflows.test_cancellation_pauses_checkin_then_revokes_credential_and_queue) ... ok
+test_categories_and_roles_are_checked (tests.test_workflows.Workflows.test_categories_and_roles_are_checked) ... ok
+test_credential_scope_repeat_and_correction (tests.test_workflows.Workflows.test_credential_scope_repeat_and_correction) ... ok
+test_duplicate_keys_and_second_click_do_not_reallocate (tests.test_workflows.Workflows.test_duplicate_keys_and_second_click_do_not_reallocate) ... ok
+test_expiration_releases_seat_and_organizer_can_dispatch_next (tests.test_workflows.Workflows.test_expiration_releases_seat_and_organizer_can_dispatch_next) ... ok
+test_parallel_last_seat_never_oversells (tests.test_workflows.Workflows.test_parallel_last_seat_never_oversells) ... ok
+test_post_event_absence_and_export_exclude_waitlisted (tests.test_workflows.Workflows.test_post_event_absence_and_export_exclude_waitlisted) ... ok
+test_rejected_review_restores_previous_version (tests.test_workflows.Workflows.test_rejected_review_restores_previous_version) ... ok
+test_revoking_assignment_stops_checkin (tests.test_workflows.Workflows.test_revoking_assignment_stops_checkin) ... ok
+test_search_finds_published_event_and_supports_filters (tests.test_workflows.Workflows.test_search_finds_published_event_and_supports_filters) ... ok
+test_second_reviewer_cannot_skip_first_stage (tests.test_workflows.Workflows.test_second_reviewer_cannot_skip_first_stage) ... ok
+test_signup_cutoff_is_checked_on_server (tests.test_workflows.Workflows.test_signup_cutoff_is_checked_on_server) ... ok
+test_snapshot_restores_registration_and_credential (tests.test_workflows.Workflows.test_snapshot_restores_registration_and_credential) ... ok
+test_update_pauses_signup_and_rejects_stale_version_on_release (tests.test_workflows.Workflows.test_update_pauses_signup_and_rejects_stale_version_on_release) ... ok
+test_waitlist_is_opt_in_and_fifo_with_held_quota (tests.test_workflows.Workflows.test_waitlist_is_opt_in_and_fifo_with_held_quota) ... ok
+
+======================================================================
+ERROR: test_end_of_input_at_login_exits_without_traceback (tests.test_lab4_integration.ConsoleInputTest.test_end_of_input_at_login_exits_without_traceback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/tests/test_lab4_integration.py", line 104, in test_end_of_input_at_login_exits_without_traceback
+    shell.run()
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/campus/console.py", line 444, in run
+    self.run_line(line)
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/campus/console.py", line 461, in run_line
+    show(handler(**values))
+         ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/campus/console.py", line 403, in login
+    self.actor = self.accounts.login(account, getpass("密码："))
+                                              ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+EOFError
+
+======================================================================
+FAIL: test_fifo_with_equal_queue_timestamps (tests.test_lab4_integration.Lab4Integration.test_fifo_with_equal_queue_timestamps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/tests/test_lab4_integration.py", line 80, in test_fifo_with_equal_queue_timestamps
+    self.assertEqual(ids, [carol.id, bob.id])
+AssertionError: Lists differ: [2, 3] != [3, 2]
+
+First differing element 0:
+2
+3
+
+- [2, 3]
++ [3, 2]
+
+======================================================================
+FAIL: test_seat_freed_before_candidate_joins (tests.test_lab4_integration.Lab4Integration.test_seat_freed_before_candidate_joins)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/b5ca2c430908/lab4_work/lab3/code/tests/test_lab4_integration.py", line 92, in test_seat_freed_before_candidate_joins
+    self.assertEqual(self.reg.join_waitlist(self.bob, potential.id).state, "offered")
+AssertionError: <RegistrationState.WAITING: 'waiting'> != 'offered'
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.919s
+
+FAILED (failures=2, errors=1)

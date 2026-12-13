@@ -1,0 +1,76 @@
+{
+  "messages": [
+    {
+      "type": "warning",
+      "symbol": "duplicate-key",
+      "message": "Duplicate key 'draft' in dictionary",
+      "messageId": "W0109",
+      "confidence": "UNDEFINED",
+      "module": "campus.console",
+      "obj": "",
+      "line": 33,
+      "column": 15,
+      "endLine": 52,
+      "endColumn": 1,
+      "path": "campus/console.py",
+      "absolutePath": "campus/console.py"
+    },
+    {
+      "type": "error",
+      "symbol": "undefined-variable",
+      "message": "Undefined variable 'show_tim'",
+      "messageId": "E0602",
+      "confidence": "UNDEFINED",
+      "module": "campus.console",
+      "obj": "display_value",
+      "line": 80,
+      "column": 15,
+      "endLine": 80,
+      "endColumn": 23,
+      "path": "campus/console.py",
+      "absolutePath": "campus/console.py"
+    },
+    {
+      "type": "error",
+      "symbol": "no-value-for-parameter",
+      "message": "No value for argument 'value' in function call",
+      "messageId": "E1120",
+      "confidence": "UNDEFINED",
+      "module": "campus.console",
+      "obj": "Console.run",
+      "line": 440,
+      "column": 16,
+      "endLine": 440,
+      "endColumn": 22,
+      "path": "campus/console.py",
+      "absolutePath": "campus/console.py"
+    },
+    {
+      "type": "warning",
+      "symbol": "unused-import",
+      "message": "Unused show_time imported from domain",
+      "messageId": "W0611",
+      "confidence": "UNDEFINED",
+      "module": "campus.console",
+      "obj": "",
+      "line": 13,
+      "column": 0,
+      "endLine": 13,
+      "endColumn": 58,
+      "path": "campus/console.py",
+      "absolutePath": "campus/console.py"
+    }
+  ],
+  "statistics": {
+    "messageTypeCount": {
+      "fatal": 0,
+      "error": 2,
+      "warning": 2,
+      "refactor": 0,
+      "convention": 0,
+      "info": 0
+    },
+    "modulesLinted": 14,
+    "score": 9.904534606205251
+  }
+}

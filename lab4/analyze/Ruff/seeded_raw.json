@@ -1,0 +1,75 @@
+[
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 59,
+      "row": 13
+    },
+    "filename": "campus/console.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from .domain import Role, RuleError, parse_time",
+          "end_location": {
+            "column": 59,
+            "row": 13
+          },
+          "location": {
+            "column": 1,
+            "row": 13
+          }
+        }
+      ],
+      "message": "Remove unused import: `.domain.show_time`"
+    },
+    "location": {
+      "column": 50,
+      "row": 13
+    },
+    "message": "`.domain.show_time` imported but unused",
+    "name": "unused-import",
+    "noqa_row": 13,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F601",
+    "end_location": {
+      "column": 12,
+      "row": 35
+    },
+    "filename": "campus/console.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 35
+    },
+    "message": "Dictionary key literal `\"draft\"` repeated",
+    "name": "multi-value-repeated-key-literal",
+    "noqa_row": 35,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-value-repeated-key-literal"
+  },
+  {
+    "cell": null,
+    "code": "F821",
+    "end_location": {
+      "column": 24,
+      "row": 80
+    },
+    "filename": "campus/console.py",
+    "fix": null,
+    "location": {
+      "column": 16,
+      "row": 80
+    },
+    "message": "Undefined name `show_tim`",
+    "name": "undefined-name",
+    "noqa_row": 80,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undefined-name"
+  }
+]
