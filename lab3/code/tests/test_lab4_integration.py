@@ -112,4 +112,4 @@ class ConsoleInputTest(unittest.TestCase):
         ):
             shell.run()
         self.assertIsNone(shell.actor)
-        self.assertIn("退出", messages.getvalue())
+        self.assertIn("输入结束，已退出。", messages.getvalue())

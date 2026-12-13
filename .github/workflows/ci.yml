@@ -1,0 +1,36 @@
+name: Lab 4 Python tests
+
+# Run on pushes to the lab branch or main, and PRs targeting either branch.
+on:
+  push:
+    branches: [lab4-testing, main]
+  pull_request:
+    branches: [lab4-testing, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # compileall, all unittest cases, then the zipapp build.
+      - name: Build and run unit and integration tests
+        working-directory: lab3/code
+        run: python build.py --test
+      - name: Run the packaged demo
+        working-directory: lab3/code
+        run: python dist/campus.pyz demo
+      - name: Install the fuzz test dependency
+        run: python -m pip install hypothesis==6.173.2
+      - name: Run local input fuzz tests
+        env:
+          PYTHONPATH: lab3/code
+        run: python lab4/test/fuzz_console.py --expect pass

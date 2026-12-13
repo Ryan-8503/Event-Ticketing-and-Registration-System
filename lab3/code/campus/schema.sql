@@ -179,3 +179,4 @@ CREATE TABLE IF NOT EXISTS audit (
     created_at INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS audit_scope ON audit(event_id, created_at);
+CREATE INDEX IF NOT EXISTS audit_by_action_object ON audit(action, object_id, id);

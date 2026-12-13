@@ -1,0 +1,42 @@
+{
+  "1": {
+    "id": "S2",
+    "name": "重复的草稿状态键",
+    "File": "campus/console.py",
+    "Line": 33,
+    "At": "\"draft\": \"已发布\"",
+    "code": "W0109",
+    "phase": "seeded",
+    "evidence": "后值覆盖原草稿标签，草稿被错误展示"
+  },
+  "2": {
+    "id": "S1",
+    "name": "未定义的时间显示函数",
+    "File": "campus/console.py",
+    "Line": 80,
+    "At": "return show_tim(value)",
+    "code": "E0602",
+    "phase": "seeded",
+    "evidence": "时间展示会引用未定义变量"
+  },
+  "3": {
+    "id": "S3",
+    "name": "缺少显示函数实参",
+    "File": "campus/console.py",
+    "Line": 440,
+    "At": "show()",
+    "code": "E1120",
+    "phase": "seeded",
+    "evidence": "help 路径调用未传入 value 参数"
+  },
+  "4": {
+    "id": "S1-consequence",
+    "name": "未使用的时间函数导入",
+    "File": "campus/console.py",
+    "Line": 13,
+    "At": "from .domain import ... show_time",
+    "code": "W0611",
+    "phase": "seeded",
+    "evidence": "S1 的伴随告警，不另计一个种子"
+  }
+}

@@ -446,6 +446,9 @@ class Console:
                 pass
             except (RuleError, ValueError, OSError, sqlite3.Error) as error:
                 print(f"操作未完成：{error}", file=sys.stderr)
+            except EOFError:
+                print("\n输入结束，已退出。")
+                return
             except KeyboardInterrupt:
                 print("\n已中止本次操作。")
 

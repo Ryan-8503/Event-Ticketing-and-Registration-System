@@ -1,0 +1,32 @@
+{
+  "1": {
+    "id": "S1-consequence",
+    "name": "未使用的时间函数导入",
+    "File": "campus/console.py",
+    "Line": 13,
+    "At": "from .domain import ... show_time",
+    "code": "F401",
+    "phase": "seeded",
+    "evidence": "S1 的伴随告警，不另计一个种子"
+  },
+  "2": {
+    "id": "S2",
+    "name": "重复的草稿状态键",
+    "File": "campus/console.py",
+    "Line": 35,
+    "At": "\"draft\": \"已发布\"",
+    "code": "F601",
+    "phase": "seeded",
+    "evidence": "后值覆盖原草稿标签，草稿被错误展示"
+  },
+  "3": {
+    "id": "S1",
+    "name": "未定义的时间显示函数",
+    "File": "campus/console.py",
+    "Line": 80,
+    "At": "return show_tim(value)",
+    "code": "F821",
+    "phase": "seeded",
+    "evidence": "时间展示会引用未定义变量"
+  }
+}

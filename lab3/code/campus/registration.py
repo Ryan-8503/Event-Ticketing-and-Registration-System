@@ -229,6 +229,10 @@ class Registrations:
                 event_id=target["event_id"],
                 object_id=registration_id,
             )
+            self._dispatch(con, target, now, 30)
+            current = registration(con, registration_id)
+            if current["state"] == State.OFFERED:
+                return SignupResult(registration_id, State.OFFERED, "已有空位，请确认")
             return SignupResult(registration_id, State.WAITING, "已加入候补")
 
     def decline_waitlist(self, actor, registration_id):
@@ -277,8 +281,9 @@ class Registrations:
         count = 0
         deadline = min(now + minutes * 60, target["offer_end"])
         candidates = con.execute(
-            """SELECT * FROM registrations WHERE pool_id=? AND state='waiting'
-               ORDER BY queued_at,id""",
+            """SELECT r.* FROM registrations r WHERE r.pool_id=? AND r.state='waiting'
+               ORDER BY (SELECT MIN(a.id) FROM audit a
+                         WHERE a.action='waitlist_join' AND a.object_id=r.id),r.id""",
             (target["id"],),
         ).fetchall()
         remaining = self._available(con, target)
@@ -486,7 +491,8 @@ class Registrations:
                             FROM registrations r LEFT JOIN offers o
                             ON o.registration_id=r.id AND o.state='open'
                             WHERE r.pool_id=? AND r.state IN ('waiting','offered')
-                            ORDER BY r.queued_at,r.id""",
+                            ORDER BY (SELECT MIN(a.id) FROM audit a
+                                      WHERE a.action='waitlist_join' AND a.object_id=r.id),r.id""",
                     (pool_id,),
                 ),
             }

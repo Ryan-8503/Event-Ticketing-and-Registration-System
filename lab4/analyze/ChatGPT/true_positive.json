@@ -1,0 +1,38 @@
+{
+  "1": {
+    "id": "D1",
+    "name": "同秒入队的次序错误",
+    "File": "campus/registration.py",
+    "Line": 281,
+    "At": "ORDER BY queued_at,id",
+    "phase": "baseline",
+    "evidence": "同秒不同入队顺序，观察为 [2,3]，要求 [3,2]；修复后通过"
+  },
+  "2": {
+    "id": "D2",
+    "name": "先有空位再加入候补时停在等待状态",
+    "File": "campus/registration.py",
+    "Line": 232,
+    "At": "return SignupResult(registration_id, State.WAITING, ...)",
+    "phase": "baseline",
+    "evidence": "基线实际 waiting；应为 offered；修复后通过"
+  },
+  "3": {
+    "id": "S1",
+    "name": "未定义的时间显示函数",
+    "File": "campus/console.py",
+    "Line": 80,
+    "At": "return show_tim(value)",
+    "phase": "seeded",
+    "evidence": "时间展示会引用未定义变量"
+  },
+  "4": {
+    "id": "S2",
+    "name": "重复的草稿状态键",
+    "File": "campus/console.py",
+    "Line": 35,
+    "At": "\"draft\": \"已发布\"",
+    "phase": "seeded",
+    "evidence": "后值覆盖原草稿标签，草稿被错误展示"
+  }
+}

@@ -5,10 +5,10 @@ import io
 from contextlib import redirect_stdout
 from unittest.mock import patch
 
-from hypothesis import given, settings, strategies as st
-from hypothesis.errors import NoSuchExample
-
 from campus.console import Console
+from hypothesis import given, settings
+from hypothesis import strategies as st
+from hypothesis.errors import NoSuchExample
 
 ACCOUNTS = st.text(alphabet="abcdefghijklmnopqrstuvwxyz", min_size=1, max_size=12)
 

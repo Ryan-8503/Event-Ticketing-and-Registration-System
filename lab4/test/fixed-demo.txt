@@ -1,0 +1,8 @@
+1. 两级审核通过；甲 registered；重复提交仍为记录 #1
+2. 乙满额时状态 applying；本人同意后 waiting
+3. 甲取消，乙获递补机会，保留名额=1, 剩余=0
+4. 乙确认：registered，颁发有效凭证
+5. 首次验票 accepted，第二次 duplicate
+6. 结算：报名=2，到场=1，缺席=1
+7. 导出名单：2 条
+8. 处罚申诉：accepted

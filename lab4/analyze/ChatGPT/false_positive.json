@@ -1,0 +1,11 @@
+{
+  "1": {
+    "id": "FP1",
+    "name": "名额判断和写入分离导致两人同时占用最后一席",
+    "File": "campus/registration.py",
+    "Line": 68,
+    "At": "with self.db.logged_write(...) as con:",
+    "phase": "baseline",
+    "evidence": "配额查询和写入处于同一 BEGIN IMMEDIATE 写事务；基线已有双线程用例通过。"
+  }
+}
